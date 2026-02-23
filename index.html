@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LOBSTAR: Abyss Rampage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startScreen">
+    <img src="assets/lobstar.jpg" class="coverImage">
+    <h1>LOBSTAR: ABYSS RAMPAGE</h1>
+    <button onclick="startGame()">START GAME</button>
+</div>
+
+<div id="gameOverScreen" style="display:none;">
+    <h1>GAME OVER</h1>
+    <button onclick="location.reload()">RESTART</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
